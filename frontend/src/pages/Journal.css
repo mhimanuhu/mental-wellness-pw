@@ -1,0 +1,122 @@
+.journal-page { max-width: 700px; display: flex; flex-direction: column; gap: 16px; }
+
+.journal-form { display: flex; flex-direction: column; gap: 14px; }
+
+.journal-prompt { padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+
+.prompt-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.prompt-icon { font-size: 1.3rem; }
+
+.journal-submit { width: 100%; }
+
+/* Success */
+.journal-success {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px;
+}
+
+.reflection-box {
+  padding: 20px;
+  background: var(--primary-dim);
+  border: 1px solid rgba(129,140,248,0.3);
+  border-radius: var(--radius);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--primary);
+  font-style: italic;
+  text-align: center;
+}
+
+/* Past entries */
+.past-entries { margin-top: 8px; }
+
+.entries-list { display: flex; flex-direction: column; gap: 10px; }
+
+.entry-item { overflow: hidden; }
+
+.entry-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  transition: background var(--transition);
+}
+
+.entry-summary::-webkit-details-marker { display: none; }
+.entry-summary::before {
+  content: '▶';
+  font-size: 0.7rem;
+  color: var(--muted);
+  transition: transform var(--transition);
+}
+details[open] .entry-summary::before { transform: rotate(90deg); }
+
+.entry-summary:hover { background: rgba(255,255,255,0.03); }
+
+.entry-date {
+  font-size: 0.8rem;
+  color: var(--primary);
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.entry-preview {
+  font-size: 0.87rem;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.entry-body {
+  padding: 0 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  margin-top: 0;
+  padding-top: 16px;
+}
+
+.entry-field {}
+
+.entry-field-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.entry-field p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.entry-reflection {
+  font-size: 0.87rem;
+  color: var(--primary);
+  padding: 10px 14px;
+  background: var(--primary-dim);
+  border-radius: var(--radius-sm);
+  font-style: italic;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}

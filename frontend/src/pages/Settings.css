@@ -1,0 +1,29 @@
+.settings-page { max-width: 640px; }
+.settings-form { display: flex; flex-direction: column; gap: 16px; }
+.settings-section { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.settings-fields { display: flex; flex-direction: column; gap: 14px; }
+.settings-save { width: 100%; }
+
+.about-section {
+  align-items: center;
+  text-align: center;
+}
+
+.about-logo { font-size: 3rem; }
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.tech-badge {
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--primary-dim);
+  border: 1px solid rgba(129,140,248,0.3);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 500;
+}

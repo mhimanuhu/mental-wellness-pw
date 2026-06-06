@@ -1,0 +1,16 @@
+{
+  "name": "MindMap",
+  "short_name": "MindMap",
+  "description": "AI Mental Wellness Tracker for Indian exam students",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E1A",
+  "theme_color": "#818CF8",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "categories": ["health", "education"],
+  "lang": "hi-IN"
+}

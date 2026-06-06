@@ -1,0 +1,225 @@
+.toolkit-page { max-width: 960px; }
+.toolkit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 700px) { .toolkit-grid { grid-template-columns: 1fr; } }
+
+.tool-card { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+
+.tool-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tool-icon { font-size: 1.8rem; line-height: 1; flex-shrink: 0; }
+.sessions-badge {
+  margin-left: auto;
+  background: var(--accent-dim);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Breathing */
+.breathe-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.breathe-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-dim);
+  transition: all 1s ease;
+  position: relative;
+}
+
+.breathe-circle.inhale {
+  animation: breathe-in 4s ease-in forwards;
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.breathe-circle.hold {
+  border-color: var(--warning);
+  background: var(--warning-dim);
+  transform: scale(1.4);
+}
+
+.breathe-circle.exhale {
+  animation: breathe-out 8s ease-out forwards;
+  border-color: var(--primary);
+  background: var(--primary-dim);
+}
+
+.breathe-count {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.breathe-phase {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.breathe-idle { font-size: 3rem; }
+.breathe-hint { font-size: 0.85rem; }
+
+/* Pomodoro */
+.pomo-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.pomo-ring {
+  width: 140px;
+  height: 140px;
+}
+
+.pomo-time {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.pomo-mode {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.mode-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.mode-btn.active {
+  background: var(--primary-dim);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.break-msg {
+  color: var(--accent);
+  padding: 10px;
+  background: var(--accent-dim);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+/* Affirmation */
+.affirmation-card { min-height: 280px; }
+
+.affirmation-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.7;
+  color: var(--primary);
+  padding: 20px;
+  background: var(--primary-dim);
+  border-radius: var(--radius);
+  border: 1px solid rgba(129,140,248,0.3);
+}
+
+.affirmation-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px;
+  flex: 1;
+}
+
+/* SOS */
+.sos-card { border-color: rgba(248, 113, 113, 0.25) !important; }
+.sos-card:hover { border-color: rgba(248, 113, 113, 0.4) !important; }
+
+.helplines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.helpline-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.grounding-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255,255,255,0.03);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.grounding-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+.grounding-item:last-child { border-bottom: none; }
+
+.grounding-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--danger-dim);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.call-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: rgba(248,113,113,0.06);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(248,113,113,0.2);
+}

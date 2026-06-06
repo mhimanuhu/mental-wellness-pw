@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.2.0",
+    "morgan": "^1.11.0",
+    "node-fetch": "^3.3.2",
+    "sarvamai": "^1.1.7",
+    "twilio": "^6.0.2"
+  },
+  "name": "mindmap-backend",
+  "version": "1.0.0",
+  "description": "MindMap Mental Wellness Tracker API for Indian exam students",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "start:bg": "nohup node server.js >> /tmp/mindmap-backend.log 2>&1 & echo $! > /tmp/mindmap-backend.pid && echo 'Backend started, PID:' $(cat /tmp/mindmap-backend.pid)",
+    "stop": "kill $(cat /tmp/mindmap-backend.pid 2>/dev/null) 2>/dev/null && rm -f /tmp/mindmap-backend.pid && echo 'Backend stopped' || echo 'Not running'",
+    "logs": "tail -f /tmp/mindmap-backend.log"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
